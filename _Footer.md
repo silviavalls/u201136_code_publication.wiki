@@ -1,1 +1,1 @@
-Dive in to this exciting world!
+Dive into this exciting world!
