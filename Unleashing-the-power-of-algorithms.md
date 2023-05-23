@@ -4,4 +4,4 @@ Algorithms can have different complexities and can be designed for a wide range 
 
 In addition, we must take into account that there are many types of algorithms. If we are interested in the area of ​​health, there are algorithms called 'evolutionary algorithms'. These are very powerful tools to solve optimization problems by simulating evolutionary processes. They take advantage of biological concepts such as natural selection and reproduction to find solutions to complex problems.
 
-Therefore, if you are interested in mixing the field of engineering and medicine, algorithms are such a wide world that it will allow you to combine these two fields. Be brave to dive in it!
+Therefore, if you are interested in mixing the field of engineering and medicine, algorithms are such a wide world that it will allow you to combine these two fields. Be brave to dive on it!
