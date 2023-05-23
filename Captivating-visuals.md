@@ -1,4 +1,4 @@
-![image](https://github.com/silviavalls/u201136_code_publication/assets/132347241/6ea1e47f-30c6-4e76-a9e7-678aafc66f57)
+![image](https://github.com/silviavalls/u201136_code_publication/assets/132347241/01aa4848-56dd-4ff9-a98f-83abba475f8f)
 
 Three dimensional fitness landscape. It includes 2 local optimums.
 
